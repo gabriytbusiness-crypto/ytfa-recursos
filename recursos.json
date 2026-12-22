@@ -1,0 +1,43 @@
+{
+  "base_url": "https://raw.githubusercontent.com/gabriytbusiness-crypto/ytfa-recursos/main",
+  "testimonios": {
+    "alejandro": {
+      "nombre": "Alejandro",
+      "resumen": "De trabajar en un McDonald's a +9K al mes con sus canales faceless",
+      "audio": "audios/testimonio-alejandro.m4a",
+      "video": "https://www.youtube.com/watch?v=cMZLAF5sqlg"
+    },
+    "claudia": {
+      "nombre": "Claudia",
+      "resumen": "",
+      "audio": "audios/testimonio-claudia.m4a",
+      "video": "https://www.youtube.com/watch?v=PqfCwJHwI_0"
+    },
+    "cesar": {
+      "nombre": "César",
+      "resumen": "Médico, de cero a +13.000€ al mes",
+      "audio": "audios/testimonio-cesar.m4a",
+      "video": null
+    },
+    "luis": {
+      "nombre": "Luis (Colombia)",
+      "resumen": "",
+      "audio": "audios/testimonio-luis-colombia.m4a",
+      "video": "https://www.youtube.com/watch?v=c_mjy8k7uvA"
+    },
+    "marc-miguel": {
+      "nombre": "Marc y Miguel",
+      "resumen": "",
+      "audio": "audios/testimonio-marc-y-miguel.m4a",
+      "video": "https://www.youtube.com/watch?v=8zqum7Mf2s4"
+    }
+  },
+  "videos_valor": [
+    {"id": "video-100-dia", "titulo": "100€/día con un NUEVO CANAL FACELESS hecho con IA", "url": "https://youtu.be/zpa_phAvbWw"},
+    {"id": "video-claude-30-dias", "titulo": "Claude + YouTube pueden cambiar tu vida en 30 días", "url": "https://www.youtube.com/watch?v=pJsriBuJDCQ"}
+  ],
+  "lead_magnets": {
+    "YOUTUBE": {"descripcion": "Guía paso a paso para empezar un canal faceless", "url": null},
+    "TRUST": {"descripcion": "Pendiente de definir", "url": null}
+  }
+}
